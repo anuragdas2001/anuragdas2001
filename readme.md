@@ -1,117 +1,132 @@
-<!-- ═══════════════════════ HEADER ═══════════════════════ -->
+\<!-- ================= TERMINAL HEADER ================= -->
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=220&section=header&text=ANURAG%20DAS&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Products%20%7C%20Engineering%20Solutions&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=110&section=header&text=ANURAG_DAS&fontSize=38&fontColor=C5FF4A&fontAlignY=48&desc=FULL_STACK_ENGINEER%20%7C%20SAAS_BUILDER&descSize=13&descColor=58A6FF&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=110\&section=header\&text=ANURAG_DAS\&fontSize=38\&fontColor=C5FF4A\&fontAlignY=48\&desc=FULL_STACK_ENGINEER%20%7C%20SAAS_BUILDER\&descSize=13\&descColor=58A6FF\&animation=fadeIn)" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Full+Stack+Engineer;SaaS+Builder+%26+Founder+%40+Habitly;Open+Source+Contributor;Exploring+AI+%26+Modern+Web+Technologies" alt="Typing SVG" />
-</a>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=C5FF4A&center=true&vCenter=true&width=650&lines=Initializing+developer+environment...;Building+scalable+web+applications;Exploring+AI+%26+distributed+systems;Open+source+%7C+Build+%7C+Ship+%7C+Repeat](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=14\&duration=3000\&pause=1000\&color=C5FF4A\&center=true\&vCenter=true\&width=650\&lines=Initializing+developer+environment...;Building+scalable+web+applications;Exploring+AI+%26+distributed+systems;Open+source+%7C+Build+%7C+Ship+%7C+Repeat)" />
 
-<br/>
-
-<a href="https://www.linkedin.com/in/anurag-das-264703206/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://habitly.dev"><img src="https://img.shields.io/badge/Habitly-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:anuragdas12921@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-</div>
+\</div>
 
 ---
 
-## `$ whoami`
+### `01 // SYSTEM INFORMATION`
 
-I'm **Anurag Das**, a Full Stack Engineer passionate about building products that solve real-world problems.
+```yaml
+USER       : Anurag Das
+ROLE       : Full Stack Engineer
+EXPERIENCE : 2+ Years
+LOCATION   : India
+FOCUS      : SaaS, AI, Web Engineering
+CURRENTLY  : Founder @ Habitly
+OPEN_SOURCE: Open Healthcare Network (CARE)
+```
 
-I enjoy working across the stack — from crafting intuitive interfaces to designing backend architectures and scalable APIs.
+### `02 // EXECUTING WHOAMI`
 
-- 🚀 Founder of [Habitly](https://habitly.dev) — building a habit-tracking product.
-- 💻 2+ years of experience developing full-stack applications.
-- 🌱 Open-source contributor at [Open Healthcare Network](https://github.com/ohcnetwork).
-- 🧑‍🏫 Mentored 500+ students in React and MERN Stack development.
-- 🧠 Currently exploring AI, system design and better software architecture.
+```bash
+$ whoami
+```
 
----
+Full Stack Engineer interested in building scalable applications, solving engineering problems, and turning ideas into products.
 
-## ⚡ Technologies & Tools
+I work across frontend, backend, databases, and infrastructure. Beyond engineering, I enjoy mentoring developers and contributing to open-source ecosystems.
 
-<div align="center">
+```bash
+$ cat /etc/interests
+```
 
-### Languages
-<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,java&theme=dark" />
+- Distributed Systems & Backend Engineering
+- Artificial Intelligence & Applied AI
+- Data Structures & Algorithms
+- Open Source Development
+- Product Engineering & SaaS
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&theme=dark" />
+### `03 // TECHNICAL ENVIRONMENT`
 
-### Backend & Database
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,postgres,mongodb,prisma&theme=dark" />
+**[ LANGUAGES ]**
 
-### DevOps & Tools
-<img src="https://skillicons.dev/icons?i=docker,aws,cloudflare,git,github,linux,postman,vercel&theme=dark" />
+\<div align="left"> \<img src="[https://skillicons.dev/icons?i=ts,js,python,cpp,java&theme=dark](https://skillicons.dev/icons?i=ts,js,python,cpp,java\&theme=dark)" /> \</div>
 
-</div>
+**[ FRONTEND RUNTIME ]**
 
----
+\<div align="left"> \<img src="[https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&theme=dark](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css\&theme=dark)" /> \</div>
 
-## 🛠️ Things I've Built
+**[ BACKEND INFRASTRUCTURE ]**
 
-<table>
-<tr>
-<td width="50%">
+\<div align="left"> \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,django,postgres,mongodb,prisma,redis&theme=dark](https://skillicons.dev/icons?i=nodejs,express,nestjs,django,postgres,mongodb,prisma,redis\&theme=dark)" /> \</div>
 
-### Habitly
-**Habit Tracking SaaS**
+**[ DEVOPS & TOOLING ]**
 
-Building a product focused on helping people develop consistent habits and track their progress.
+\<div align="left"> \<img src="[https://skillicons.dev/icons?i=docker,aws,cloudflare,git,github,linux,postman,vercel&theme=dark](https://skillicons.dev/icons?i=docker,aws,cloudflare,git,github,linux,postman,vercel\&theme=dark)" /> \</div>
 
-[Explore Habitly →](https://habitly.dev)
+### `04 // ACTIVE PROCESSES`
 
-</td>
-<td width="50%">
+| Process        | Description                       | Status       |
+| -------------- | --------------------------------- | ------------ |
+| Habitly        | Habit tracking SaaS               | Building     |
+| Open Source    | Open Healthcare Network CARE      | Contributing |
+| AI Engineering | Exploring AI-powered applications | Learning     |
+| System Design  | Architecture and scalability      | Learning     |
 
-### SalonMate
-**Salon Booking Platform**
+### `05 // DEPLOYED PROJECTS`
 
-A location-based marketplace connecting users with salons, barbers and grooming professionals.
+**Habitly — Habit Tracking SaaS**
 
-</td>
-</tr>
-</table>
+A product focused on habit formation, consistency, and personal growth.
 
----
+[habitly.dev](https://habitly.dev)
 
-## 📊 GitHub Activity
+**SalonMate — Booking Marketplace**
 
-<div align="center">
+A location-based salon booking platform built using Next.js and Django REST Framework.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anuragdas2001&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" />
+### `06 // OPEN SOURCE CONTRIBUTIONS`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragdas2001&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
+**Open Healthcare Network — CARE**
 
-<br/><br/>
+- Contributed to the React and TypeScript codebase.
+- Fixed an expanding textarea layout issue in the CreateInvoice form.
+- [Issue #16263](https://github.com/ohcnetwork/care/issues/16263)
+- [Pull Request #17244](https://github.com/ohcnetwork/care/pull/17244)
 
-<img width="70%" src="https://streak-stats.demolab.com?user=anuragdas2001&hide_border=true&background=0D1117&ring=818CF8&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+### `07 // GITHUB TELEMETRY`
 
-<br/><br/>
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anuragdas2001&bg_color=0D1117&color=C9D1D9&line=818CF8&point=60A5FA&area=true&hide_border=true" width="100%" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=anuragdas2001&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C5FF4A&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=anuragdas2001\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=C5FF4A\&icon_color=58A6FF\&text_color=C9D1D9\&rank_icon=github)" />
 
-</div>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anuragdas2001&layout=compact&hide_border=true&bg_color=0D1117&title_color=C5FF4A&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=anuragdas2001\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=C5FF4A\&text_color=C9D1D9)" />
 
----
+\<br/>\<br/>
 
-## 🤝 Let's Connect
+\<img width="85%" src="[https://streak-stats.demolab.com?user=anuragdas2001&theme=dark&hide_border=true&background=0D1117&ring=C5FF4A&fire=58A6FF&currStreakLabel=C5FF4A](https://streak-stats.demolab.com?user=anuragdas2001\&theme=dark\&hide_border=true\&background=0D1117\&ring=C5FF4A\&fire=58A6FF\&currStreakLabel=C5FF4A)" />
 
-<div align="center">
+\<br/>\<br/>
 
-<a href="https://www.linkedin.com/in/anurag-das-264703206/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/anuragdas12921/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
-<a href="mailto:anuragdas12921@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://habitly.dev"><img src="https://img.shields.io/badge/Website-000000?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=anuragdas2001&bg_color=0D1117&color=C9D1D9&line=C5FF4A&point=58A6FF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=anuragdas2001\&bg_color=0D1117\&color=C9D1D9\&line=C5FF4A\&point=58A6FF\&area=true\&hide_border=true)" width="100%" />
 
-<br/><br/>
+\</div>
 
-*"Build things. Break things. Learn. Repeat."*
+### `08 // ESTABLISH CONNECTION`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0F172A&height=100&section=footer" width="100%" />
+```bash
+$ connect --with anurag
+```
 
-</div>
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/anurag-das-264703206/](https://www.linkedin.com/in/anurag-das-264703206/)">\<img src="[https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=58A6FF)" />\</a>
+\<a href="[https://leetcode.com/anuragdas12921/](https://leetcode.com/anuragdas12921/)">\<img src="[https://img.shields.io/badge/LEETCODE-0D1117?style=for-the-badge&logo=leetcode&logoColor=C5FF4A](https://img.shields.io/badge/LEETCODE-0D1117?style=for-the-badge\&logo=leetcode\&logoColor=C5FF4A)" />\</a>
+\<a href="mailto\:anuragdas12921\@gmail.com">\<img src="[https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" />\</a>
+\<a href="[https://habitly.dev](https://habitly.dev)">\<img src="[https://img.shields.io/badge/HABITLY-0D1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF](https://img.shields.io/badge/HABITLY-0D1117?style=for-the-badge\&logo=vercel\&logoColor=FFFFFF)" />\</a>
+
+\<br/>\<br/>
+
+```bash
+$ echo "BUILD. DEBUG. DEPLOY. REPEAT."
+```
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1B4332&height=90&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,100:1B4332\&height=90\&section=footer)" width="100%"/>
+
+\</div>
