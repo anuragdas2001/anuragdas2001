@@ -1,58 +1,47 @@
-<h1 align="center">Hey, I'm Anurag Das <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30px"></h1> 
+<div align="center">
 
+# Anurag Das
 
+**Full Stack Engineer · Founder of [Habitly](https://habitly.dev)**
 
-<a href="https://twitter.com/anurag12921" target="_blank"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2199/64/social_media_isometric_6-twitter-512.png" height="120px" width="120px" alt="Twitter" align="right"></a><a href="https://www.linkedin.com/in/anurag-das-264703206/" target="_blank"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2199/64/social_media_isometric_14-linkedin-512.png" height="120px" width="120px" alt="Twitter" align="right"></a>
-<a href="https://www.instagram.com/lost_ferdinand/" target="_blank"><img src="https://user-images.githubusercontent.com/64458868/139007412-d19d66a5-e265-4774-a045-22d038d2f0e4.png" height="120px" width="120px" alt="Instagram" align="right"></a>
+React · Next.js · TypeScript · Node.js · NestJS
 
+[Portfolio](https://www.anuragdas.in) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/anurag-das-developer) &nbsp;·&nbsp; [Email](mailto:anuragdas12921@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/anuragdas12921/)
 
+</div>
 
-Hi everyone! 
-I am a Junior CS Undergraduate student of Dr. Sudhir Chandra Sur Institute of Technology.
-I am passionate about problem solving. 
-I practice data structures and algorithms on Leetcode. 
-I also do competitive programming
+---
 
-here are my accounts : 
+### About
 
-Leetcode : https://leetcode.com/anuragdas12921/
-CodeForces: https://codeforces.com/profile/Anurag_Das
-CodeChef: https://www.codechef.com/users/anuragdas12921
+Full stack engineer with 2+ years of experience building SaaS platforms and AI-enabled web apps across recruiting, HRMS, scheduling, real estate and creator collaboration. I have also taught React and the MERN stack to 500+ students.
 
-I also have a keen interest in learning Web Development. 
-Definitely looking forward to learn and grow and explore more and network with like minded people.
+### Highlights
 
-DM me for any kind of collaboration or opportunities. You can also reach me out at anuragdas12921@gmail.com
+- **Habitly**: Founder · [habitly.dev](https://habitly.dev)
+- **SalonMate**: Location-based salon booking marketplace built with Next.js and Django REST Framework
+- **Open source**: Fixed a form layout bug in [Open Healthcare Network's CARE](https://github.com/ohcnetwork/care_fe/pull/17244) (React, TypeScript)
 
-## 🛠 &nbsp;Tech Stack
-<p align="left">
-  <img height="40" src="https://img.shields.io/badge/JavaScript---?style=flat-square&logo=javascript&color=grey">
-  <img height="40" src="https://img.shields.io/badge/HTML---?style=flat-square&logo=HTML5&labelColor=grey&color=grey">
-  <img height="40" src="https://img.shields.io/badge/CSS---?style=flat-square&logo=CSS3&logoColor=blue&labelColor=grey&color=grey"><br>
+### Tech Stack
 
-  <img height="40" src="https://img.shields.io/badge/Bootstrap---?style=flat-square&logo=bootstrap&logoColor=%237a09f7&color=grey">
-  <img height="40" src="https://img.shields.io/badge/Tailwind---?style=flat-square&logo=tailwind%20css&color=grey"><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,py,react,nextjs,redux,tailwind,materialui,nodejs,express,nestjs,django,postgres,mongodb,sqlite,prisma,docker,githubactions,aws,cloudflare,vercel,netlify,git,linux&perline=12&theme=dark">
+  <img alt="JavaScript, TypeScript, Python, React, Next.js, Redux, Tailwind CSS, Material UI, Node.js, Express, NestJS, Django, PostgreSQL, MongoDB, SQLite, Prisma, Docker, GitHub Actions, AWS, Cloudflare, Vercel, Netlify, Git, Linux" src="https://skillicons.dev/icons?i=js,ts,py,react,nextjs,redux,tailwind,materialui,nodejs,express,nestjs,django,postgres,mongodb,sqlite,prisma,docker,githubactions,aws,cloudflare,vercel,netlify,git,linux&perline=12&theme=light">
+</picture>
 
-  <img height="40" src="https://img.shields.io/badge/React---?style=flat-square&logo=react&logoColor=blue&color=grey">
-  <img height="40" src="https://img.shields.io/badge/NextJS---?style=flat-square&logo=next.js&logoColor=white&color=grey"><br>
-  
-  <img height="40" src="https://img.shields.io/badge/Node.JS---?style=flat-square&logo=node.js&logoColor=green&labelColor=grey&color=grey">
-  <img height="40" src="https://img.shields.io/badge/Express.JS---?style=flat-square&logo=express&logoColor=white&color=black"><br>
+### Activity
 
-  <img height="40" src="https://img.shields.io/badge/MongoDB---?style=flat-square&logo=mongodb&logoColor=green&color=grey">
-  <img height="40"  src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=anuragdas2001&theme=github-dark-blue&hide_border=true">
+  <img alt="GitHub contribution streak for anuragdas2001" src="https://streak-stats.demolab.com/?user=anuragdas2001&theme=github-light&hide_border=true">
+</picture>
 
-  <img height="40"  src="https://img.shields.io/badge/Git---?style=flat-square&logo=git&color=grey">
-  
-  
-  <img height="40" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img height="40"  src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"><br>
-  <img height="40"  src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen">
- 
-  <img height="40"  src="https://img.shields.io/badge/DSA---?style=flat-square&color=grey">
-  <img height="40"  src="https://img.shields.io/badge/-Competitive%20Coding-grey">
-</p>
+### Problem Solving
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anuragdas2001&show_icons=true&locale=en" alt="anuragdas2001" /></p>
+[LeetCode](https://leetcode.com/u/anuragdas12921/) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/Anurag_Das) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/anuragdas12921)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anuragdas2001&" alt="anuragdas2001" /></p>
+---
+
+<div align="center">
+<sub>Open to collaboration and new opportunities.</sub>
+</div>
