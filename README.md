@@ -1,8 +1,1 @@
-<!-- GITHUBWALLPAPER:START -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://pub-98d2cd4dac4e4a9d899b190ba95f3ace.r2.dev/cards/iylb8pa0oqwgengc0cpf5xrw-dark.svg?v=1796751830756">
-  <source media="(prefers-color-scheme: light)" srcset="https://pub-98d2cd4dac4e4a9d899b190ba95f3ace.r2.dev/cards/iylb8pa0oqwgengc0cpf5xrw-light.svg?v=1796751830756">
-  <img alt="GitHub profile card" src="https://pub-98d2cd4dac4e4a9d899b190ba95f3ace.r2.dev/cards/iylb8pa0oqwgengc0cpf5xrw-dark.svg?v=1796751830756">
-</picture>
-<p align="right"><sub><a href="https://githubwallpaper.com">made with githubwallpaper.com</a></sub></p>
-<!-- GITHUBWALLPAPER:END -->
+[![anuragdas2001's GitHubCard](https://githubcard.com/anuragdas2001.svg?d=IAAeQ3CleUGl)](https://githubcard.com/anuragdas2001/card?utm_source=github&utm_medium=readme)
